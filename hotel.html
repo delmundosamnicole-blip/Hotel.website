@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html>
+<head>
+	
+	 <title>Philippines 5 Star Hotel</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+  <style>
+    *{
+	margin: 0;
+	padding: 1px;
+	box-sizing: border-box;
+}
+.full-page
+{
+	height: 99%;
+	width: 99%;
+	background-image: url(bg1.png);
+	background-position: center;
+	background-size: cover;
+	position: absolute;
+}
+.navbar
+{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 100%
+	padding: 0 2rem;
+	max-width: 1600px;
+	position: sticky;
+	top: 0;
+	backround: transparent;
+	box-shadow: 0 5px 15px;
+	backdrop-filter: blur 30px;
+	z-index: 999;
+
+}
+.logo{
+	width: 80px;
+	cursor: pointer;
+	padding-left: 5px;
+
+
+}
+nav
+{
+	flex: 1;
+	text-align: right;
+	padding-top- 10px;
+
+}
+nav ul
+{
+	display: inline-block;
+	list-style: none;
+}
+nav ul li
+{
+	display: inline-block;
+	margin-right: 70px;
+}
+nav ul li a
+{
+	text-decoration: none;
+	font-size: 20px;
+	color: white;
+	font-family: sans-serif;
+
+}
+nav ul li a:hover
+{
+	color: #ffff00;
+}
+
+
+section.destinations-slider {
+      padding: 40px 20px;
+      text-align: center;
+      color: white;
+      font-family: 'Poppins',sans-serif;
+
+      
+    }
+
+    .slider-container {
+      position: relative;
+      overflow: hidden;
+      margin: auto;
+      max-width: 100%;
+    }
+
+    .destination-list {
+      display: flex;
+      gap: 20px;
+      transition: transform 0.5s ease-in-out;
+      scroll-behavior: smooth;
+      overflow-x: auto;
+      padding: 20px 0;
+    }
+
+    .destination {
+      min-width: 220px;
+      background: white;
+      padding: 10px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      flex: 0 0 auto;
+      text-align: center;
+    }
+
+    .main-img img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid white;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .destination p {
+      margin-top: 8px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .destination span {
+      font-weight: normal;
+      color: gray;
+      font-size: 12px;
+    }
+
+    .amenities-gallery {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 10px;
+    }
+
+    .amenities-gallery img {
+      width: 60px;
+      height: 60px;
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+    }
+    
+    .lightbox {
+    display: none; /* hidden by default */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.8);
+  }
+
+  .lightbox img {
+    margin: auto;
+    display: block;
+    max-width: 100%;
+    max-height: 80%;
+    margin-top: 5%;
+  }
+
+  .close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: #fff;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    
+}
+.slider-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: black;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 50%;
+      cursor: pointer;
+      z-index: 10;
+      font-size: 20px;
+    }
+
+.footer{
+  	backround: transparent;
+	color: white;
+	box-shadow: 0 5px 10px;
+	backdrop-filter: blur 30px;
+	position: sticky;
+  	padding: 15px 15px;
+  	text-align: center;
+	margin-top: 100px;
+
+}
+.footer-container{
+  	display: flex;
+  	flex-direction: column;
+  	align-items: center;
+  	gap: 15px;
+}
+.social-icons{
+ 	display: flex;
+  	gap: 20px;
+}
+.social-icons a{
+  	color: white;
+  	font-size: 20px;
+}
+.social-icons a:hover{
+  	color: #ffff00;
+}
+.footer-container{
+    	flex-direction: row;
+    	justify-content: space-between;
+   	width: 100%;
+}
+
+</style>
+</head>
+<body>
+		
+	<div class="full-page">
+		<div class="navbar">
+			<img src="Logo Hotel.jpg" class="logo">
+			
+		<nav>
+			<ul id='MenuItems'>
+				<li><a href="index.html" class="active-link">Home</a></li>
+				<li><a href="hotel.html">Hotels</a></li>
+				<li><a href="services.html">Services</a></li>				
+				<li><a href="about.html">About Us</a></li>
+				<li><a href="contact.html">Contact Us</a></li>
+			</li>
+		</ul>
+		</nav>
+		</div>
+
+
+
+<section class="destinations-slider">
+  <h2>Explore 5 Star Hotel in the Philippines</h2>
+  <p>Hand-picked luxury stays across the country</p>
+
+  <div class="slider-container">
+    
+
+    <div class="destination-list" id="slider">
+
+      
+      <div class="destination">
+        <div class="main-img"><img src="okada.jpg" alt="Okada Manila"></div>
+        <p>Okada Manila<br><span>Parañaque</span></p>
+        <div class="amenities-gallery">
+          <img src="okada-living.jpg" alt="Living Room" onclick="openLightbox(this.src)">
+          <img src="okada-pool.jpg" alt="Pool" onclick="openLightbox(this.src)">
+          <img src="okada-cr.jpg" alt="Comfort Room" onclick="openLightbox(this.src)">
+          <img src="okada-dining.jpg" alt="Dining" onclick="openLightbox(this.src)">
+        </div>
+      </div>
+
+     
+      <div class="destination">
+        <div class="main-img"><img src="peninsula.jpg" alt="Peninsula"></div>
+        <p>The Peninsula<br><span>Makati</span></p>
+        <div class="amenities-gallery">
+          <img src="peninsula-living.jpg" alt="Living Room" onclick="openLightbox(this.src)">
+          <img src="peninsula-pool.jpg" alt="Pool" onclick="openLightbox(this.src)">
+          <img src="peninsula-cr.jpg" alt="Comfort Room" onclick="openLightbox(this.src)">
+          <img src="peninsula-dining.jpg" alt="Dining" onclick="openLightbox(this.src)">
+        </div>
+      </div>
+
+       <div class="destination">
+        <div class="main-img"><img src="shangrila.jpg" alt="Shangri-La"></div>
+        <p>Shangri-La<br><span>Boracay</span></p>
+        <div class="amenities-gallery">
+          <img src="shangrila-living.jpg" alt="Living Room" onclick="openLightbox(this.src)">
+          <img src="shangrila-pool.jpg" alt="Pool" onclick="openLightbox(this.src)">
+          <img src="shangrila-cr.jpg" alt="Comfort Room" onclick="openLightbox(this.src)">
+          <img src="shangrila-dining.jpg" alt="Dining" onclick="openLightbox(this.src)">
+        </div>
+      </div>
+
+      <div class="destination">
+        <div class="main-img"><img src="seda.jpg" alt="Seda"></div>
+        <p>Seda Vertis<br><span>Quezon City</span></p>
+        <div class="amenities-gallery">
+          <img src="seda-living.jpg" alt="Living Room" onclick="openLightbox(this.src)">
+          <img src="seda-pool.jpg" alt="Pool" onclick="openLightbox(this.src)">
+          <img src="seda-cr.jpg" alt="Comfort Room" onclick="openLightbox(this.src)">
+          <img src="seda-dining.jpg" alt="Dining" onclick="openLightbox(this.src)">
+        </div>
+      </div>
+
+      <div class="destination">
+        <div class="main-img"><img src="bellevue.jpg" alt="Bellevue"></div>
+        <p>Bellevue Hotel<br><span>Alabang</span></p>
+        <div class="amenities-gallery">
+          <img src="bellevue-living.jpg" alt="Living Room" onclick="openLightbox(this.src)">
+          <img src="bellevue-pool.jpg" alt="Pool" onclick="openLightbox(this.src)">
+          <img src="bellevue-cr.jpg" alt="Comfort Room" onclick="openLightbox(this.src)">
+          <img src="bellevue-dining.jpg" alt="Dining" onclick="openLightbox(this.src)">
+        </div>
+      </div>
+
+    </div>
+
+     </div>
+</section>
+
+ <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+  <span class="close">&times;</span>
+  <img id="lightbox-img" src="">
+
+
+</div>
+<script>
+const slider = document.getElementById("slider");
+
+  function slideLeft() {
+    slider.scrollBy({
+      left: -250,
+      behavior: "smooth"
+    });
+  }
+
+  function slideRight() {
+    slider.scrollBy({
+      left: 250,
+      behavior: "smooth"
+    });
+  }
+ 
+function openLightbox(src) {
+  document.getElementById('lightbox').style.display = 'block';
+  document.getElementById('lightbox-img').src = src;
+}
+
+function closeLightbox() {
+  document.getElementById('lightbox').style.display = 'none';
+} 
+</script>
+
+	
+	<footer class="footer">
+  		<div class="footer-container">
+		<p>For Project Purposes only.</p>
+    		
+    			<div class="social-icons">
+      				<a href="https://www.facebook.com/share/1761VRM7V7/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      				<a href="https://www.instagram.com/_samnxcl?igsh=eHFINWQwcDNjbHpq" target="_blank"><i class="fab fa-instagram"></i></a>
+ 				<a href="https://t.me/samnxcl" target="_blank"><i class="fab fa-telegram-plane"></i></a>
+				
+      			</div>
+ 		</div>
+	</footer>
+
+
+
+</body>
+</html>

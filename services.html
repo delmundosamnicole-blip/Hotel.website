@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html>
+<head>
+	
+	 <title>Philippines 5 Star Hotel</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+	*{
+	margin: 0;
+	padding: 1px;
+	box-sizing: border-box;
+}
+.full-page
+{
+	height: 99%;
+	width: 99%;
+	background-image: url(bg1.png);
+	background-position: center;
+	background-size: cover;
+	position: absolute;
+}
+.navbar
+{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 100%
+	padding: 0 2rem;
+	max-width: 1600px;
+	position: sticky;
+	top: 0;
+	backround: transparent;
+	box-shadow: 0 5px 15px;
+	backdrop-filter: blur 30px;
+	z-index: 999;
+
+}
+.logo{
+	width: 80px;
+	cursor: pointer;
+	padding-left: 5px;
+
+
+}
+nav
+{
+	flex: 1;
+	text-align: right;
+	padding-top- 10px;
+
+}
+nav ul
+{
+	display: inline-block;
+	list-style: none;
+}
+nav ul li
+{
+	display: inline-block;
+	margin-right: 70px;
+}
+nav ul li a
+{
+	text-decoration: none;
+	font-size: 20px;
+	color: white;
+	font-family: sans-serif;
+
+}
+nav ul li a:hover
+{
+	color: #ffff00;
+}
+a
+{
+	text-decoration: none;
+	color: palevioletred;
+	font-size: 28px;
+}
+ 
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+      max-width: 1400px;
+      margin: auto;
+    }
+
+    .service-card {
+      background: white;
+      border-radius: 10px;
+      text-align: center;
+      padding: 13px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .service-card img {
+      width: 190px;
+      height: 106px;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    .service-card h3 {
+      margin: 2px 0;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .service-card p {
+      color: #555;
+      font-size: 13px;
+    }
+  .lightbox {
+    display: none;
+    position: fixed;
+    top:0; left:0;
+    width:100%; height:100%;
+    background: rgba(0,0,0,0.9);
+    justify-content:center;
+    align-items:center;
+    z-index: 999;
+    flex-direction: column;
+  }
+
+  .lightbox-img {
+    max-width: 90%;
+    max-height: 80%;
+    transition: opacity 0.5s ease;
+  }
+
+  .lightbox .close {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+  }
+
+  .lightbox .prev, .lightbox .next {
+    position: absolute;
+    top: 50%;
+    color: white;
+    font-size: 50px;
+    cursor: pointer;
+    user-select: none;
+    padding: 10px;
+    transform: translateY(-50%);
+  }
+  .lightbox .prev { left: 20px; }
+  .lightbox .next { right: 20px; }
+}
+
+.footer{
+  	backround: transparent;
+	color: white;
+	box-shadow: 0 5px 10px;
+	backdrop-filter: blur 30px;
+	position: sticky;
+  	padding: 15px 15px;
+  	text-align: center;
+	margin-top: 3px;
+
+}
+.footer-container{
+  	display: flex;
+  	flex-direction: column;
+  	align-items: center;
+  	gap: 15px;
+}
+.social-icons{
+ 	display: flex;
+  	gap: 20px;
+}
+.social-icons a{
+  	color: white;
+  	font-size: 20px;
+}
+.social-icons a:hover{
+  	color: #ffff00;
+}
+.footer-container{
+    	flex-direction: row;
+    	justify-content: space-between;
+   	width: 100%;
+}
+</style>
+</head>
+
+
+<body>
+	<div class="full-page">
+		<div class="navbar">
+			<img src="Logo Hotel.jpg" class="logo">
+			
+		<nav>
+			<ul id='MenuItems'>
+				<li><a href="index.html">Home</a></li>
+				<li><a href="hotel.html">Hotels</a></li>
+				<li><a href="services.html" class="active-link">Services</a></li>					<li><a href="about.html">About Us</a></li>
+				<li><a href="contact.html">Contact Us</a></li>
+			</li>
+		</ul>
+		</nav>
+		</div>
+	
+		<section class="services">
+    <div class="service-card">
+      <img src="seda-pool.jpg" alt="Swimming Pool">
+      <h3>Swimming Pool</h3>
+      <p>Enjoy A Refreshing Dip In Our Luxurious Swimming Pool.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="food-drink.jpg" alt="Food & Drink">
+      <h3>Food & Drink</h3>
+      <p>Savor Delicious Cuisines And Beverages Crafted Just For You.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="restaurant.jpg" alt="Restaurant">
+      <h3>Restaurant</h3>
+      <p>Dine In Elegance At Our On-Site Restaurant Offering Diverse Menus.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="fitness.jpg" alt="Fitness">
+      <h3>Fitness</h3>
+      <p>Stay Active And Healthy In Our State-Of-The-Art Fitness Center.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="beauty-spa.jpg" alt="Beauty Spa">
+      <h3>Beauty Spa</h3>
+      <p>Relax And Rejuvenate With Our Exclusive Spa Treatments.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="resort-beach.jpg" alt="Resort Beach">
+      <h3>Resort Beach</h3>
+      <p>Unwind On The Serene Sands Of Our Private Resort Beach.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="concierge.jpg" alt="24/7 Concierge">
+      <h3>24/7 Concierge</h3>
+      <p>Experience Top-Tier Hospitality With Round-The-Clock Concierge Services.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="valet-parking.jpg" alt="Valet Parking">
+      <h3>Valet Parking</h3>
+      <p>Enjoy Hassle-Free Parking With Our Professional Valet Service.</p>
+    </div>
+  </section>
+ 
+<div class="lightbox">
+  <span class="close">&times;</span>
+  <a class="prev">&#10094;</a>
+  <a class="next">&#10095;</a>
+  <img class="lightbox-img" src="">
+</div>
+
+<script>
+  const serviceImages = document.querySelectorAll('.service-card img');
+  const lightbox = document.querySelector('.lightbox');
+  const lightboxImg = document.querySelector('.lightbox-img');
+  const closeBtn = document.querySelector('.lightbox .close');
+  const prevBtn = document.querySelector('.lightbox .prev');
+  const nextBtn = document.querySelector('.lightbox .next');
+
+  let currentIndex = 0;
+  let slideshowInterval;
+
+   serviceImages.forEach((img, index) => {
+    img.addEventListener('click', () => {
+      currentIndex = index;
+      showImage(currentIndex);
+      lightbox.style.display = 'flex';
+      startSlideshow();
+    });
+  });
+
+  function showImage(index){
+    lightboxImg.style.opacity = 0;
+    setTimeout(() => {
+      lightboxImg.src = serviceImages[index].src;
+      lightboxImg.style.opacity = 1;
+    }, 200);
+  }
+
+ 
+  nextBtn.addEventListener('click', () => {
+    currentIndex = (currentIndex + 1) % serviceImages.length;
+    showImage(currentIndex);
+  });
+
+  prevBtn.addEventListener('click', () => {
+    currentIndex = (currentIndex - 1 + serviceImages.length) % serviceImages.length;
+    showImage(currentIndex);
+  });
+
+  
+  closeBtn.addEventListener('click', () => {
+    lightbox.style.display = 'none';
+    stopSlideshow();
+  });
+
+  lightbox.addEventListener('click', e => {
+    if(e.target === lightbox){
+      lightbox.style.display = 'none';
+      stopSlideshow();
+    }
+  });
+
+    function startSlideshow() {
+    stopSlideshow();
+    slideshowInterval = setInterval(() => {
+      currentIndex = (currentIndex + 1) % serviceImages.length;
+      showImage(currentIndex);
+    }, 3000);
+  }
+
+  function stopSlideshow() {
+    clearInterval(slideshowInterval);
+  }
+</script>
+
+    	
+<footer class="footer">
+  		<div class="footer-container">
+		<p>For Project Purposes only.</p>
+    		
+    			<div class="social-icons">
+      				<a href="https://www.facebook.com/share/1761VRM7V7/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      				<a href="https://www.instagram.com/_samnxcl?igsh=eHFINWQwcDNjbHpq" target="_blank"><i class="fab fa-instagram"></i></a>
+ 				<a href="https://t.me/samnxcl" target="_blank"><i class="fab fa-telegram-plane"></i></a>
+				
+      			</div>
+ 		</div>
+	</footer>
+			
+</body>
+</html>	
+				
+				

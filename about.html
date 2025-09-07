@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html>
+<head>
+	
+	 <title>Philippines 5 Star Hotel</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+*{
+	margin: 0;
+	padding: 1px;
+	box-sizing: border-box;
+}
+.full-page
+{
+	height: 99%;
+	width: 99%;
+	background: transparent;
+	background-position: center;
+	background-size: cover;
+	position: absolute;
+}
+.navbar
+{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 100%
+	padding: 0;
+        margin: 0;
+	position: sticky;
+	top: 0;
+	background-image: url(image.jpg.png);
+       	background-size: cover;
+	box-shadow: 0 5px 15px;
+	backdrop-filter: blur 30px;
+	z-index: 999;
+
+}
+.logo{
+	width: 80px;
+	cursor: pointer;
+	padding-left: 5px;
+
+
+}
+nav
+{
+	flex: 1;
+	text-align: right;
+	padding-top- 10px;
+
+}
+nav ul
+{
+	display: inline-block;
+	list-style: none;
+}
+nav ul li
+{
+	display: inline-block;
+	margin-right: 70px;
+}
+nav ul li a
+{
+	text-decoration: none;
+	font-size: 20px;
+	color: white;
+	font-family: sans-serif;
+
+}
+nav ul li a:hover
+{
+	color: #ffff00;
+}
+a
+{
+	text-decoration: none;
+	color: palevioletred;
+	font-size: 28px;
+}
+     #bg-overlay {
+      position: fixed;
+      inset: 0;
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      z-index: -1;
+      transition: opacity 1s ease-in-out;
+      will-change: background-position;
+      background-color: black;
+    } 
+.about-container {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 40px;
+      border-radius: 20px;
+      max-width: 3000px;
+      color: white;
+      overflow-y: auto;
+      max-height: 90vh;
+      position: center;
+      margin-top: 5px;
+      margin-bottom: 5px;
+    }
+
+    .about-container h1 {
+      font-size: 42px;
+      margin-bottom: 20px;
+      color: gold;
+      text-align: center;
+      font-family: 'Arial', serif;
+
+    }
+
+    .feature-title {
+      font-size: 28px;
+      margin-bottom: 10px;
+      color: #ffdd57;
+      text-align: center;
+    }
+
+    .about-container p {
+      font-size: 24px;
+      line-height: 1.5;
+      margin-bottom: 15px;
+      transition: opacity 0.8s ease-in-out;
+      text-align: center;
+    }
+
+    .btn-group {
+      margin-top: 20px;
+      text-align: center;
+    }
+
+    .about-container button {
+      margin: 5px;
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: gold;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .about-container button:hover {
+      background-color: orange;
+    }
+
+    .dots {
+      margin-top: 15px;
+      text-align: center;
+    }
+
+    .dot {
+      height: 10px;
+      width: 10px;
+      margin: 0 5px;
+      background-color: white;
+      border-radius: 50%;
+      display: inline-block;
+      opacity: 0.5;
+      transition: opacity 0.5s;
+      cursor: pointer;
+    }
+
+    .dot.active {
+      opacity: 1;
+      background-color: gold;
+    }
+.footer{
+  	backround: transparent;
+	color: white;
+	box-shadow: 0 5px 10px;
+	backdrop-filter: blur 30px;
+	position: sticky;
+  	padding: 15px 15px;
+  	text-align: center;
+	margin-top: 30px;
+
+}
+.footer-container{
+  	display: flex;
+  	flex-direction: column;
+  	align-items: center;
+  	gap: 15px;
+}
+.social-icons{
+ 	display: flex;
+  	gap: 20px;
+}
+.social-icons a{
+  	color: white;
+  	font-size: 20px;
+}
+.social-icons a:hover{
+  	color: #ffff00;
+}
+.footer-container{
+    	flex-direction: row;
+    	justify-content: space-between;
+   	width: 100%;
+}
+
+  </style>
+</head>
+<body>
+	<div class="full-page">
+		<div class="navbar">
+			<img src="Logo Hotel.jpg" class="logo">
+			
+		<nav>
+			<ul id='MenuItems'>
+				<li><a href="index.html">Home</a></li>
+				<li><a href="hotel.html">Hotels</a></li>
+				<li><a href="services.html">Services</a></li>				
+				<li><a href="about.html" class="active-link">About Us</a></li>
+				<li><a href="contact.html">Contact Us</a></li>
+			</li>
+		</ul>
+		</nav>
+		</div>
+	
+	<body id="about-page">
+	<div id="bg-overlay"></div>
+
+
+  <div class="about-container">
+    <h1>About Us</h1>
+    <div id="about-text">
+      <h2 class="feature-title">Welcome</h2>
+      <p>Welcome to the Philippines 5 Star Hotel...</p>
+    </div>
+    <div class="btn-group">
+      <button onclick="prevFeature()">Previous</button>
+      <button onclick="nextFeature()">Next </button>
+    </div>
+    <div class="dots" id="dots"></div>
+  </div>
+
+  <script>
+    const texts = [
+      {
+        title: "Welcome",
+        content: [
+          "Welcome to the Philippines 5 Star Hotel, where luxury meets tradition.",
+          "Nestled in the heart of the city, our hotel offers guests a world-class experience inspired by Filipino hospitality and culture.",
+          "Every detail is designed to provide comfort and elegance, ensuring that your stay is as memorable as it is relaxing."
+        ]
+      },
+      {
+        title: "Luxury Suites",
+        content: [
+          "Our suites combine modern amenities with timeless Filipino charm.",
+          "Each room is meticulously designed with spacious interiors, premium bedding, and breathtaking views of the city or ocean.",
+          "Guests enjoy access to 24/7 concierge service, private balconies, and luxury bath essentials for the ultimate retreat."
+        ]
+      },
+      {
+        title: "World-Class Dining",
+        content: [
+          "Experience world-class dining crafted by our expert chefs.",
+          "From authentic Filipino cuisine to international gourmet dishes, our restaurants deliver flavors that satisfy every palate.",
+          "With fresh, locally sourced ingredients and an atmosphere of elegance, dining with us is more than a meal — it is a culinary journey."
+        ]
+      },
+      {
+        title: "Wellness & Spa",
+        content: [
+          "Relax and rejuvenate with our spa and wellness services.",
+          "Our hotel spa features traditional Filipino healing techniques combined with modern therapies.",
+          "Indulge in massages, facials, and wellness packages designed to refresh your body, mind, and spirit, while surrounded by a peaceful and serene environment."
+        ]
+      },
+      {
+        title: "Infinity Pool & Sky Lounge",
+        content: [
+          "Enjoy breathtaking views from our infinity pool and sky lounge.",
+          "Whether you’re taking a refreshing swim or sipping cocktails at sunset, the rooftop offers panoramic views of the city skyline and nearby seas.",
+          "It’s the perfect spot for relaxation, social gatherings, or a romantic evening under the stars."
+        ]
+      }
+    ];
+
+    const backgrounds = [
+  "url('bg1.png')",
+  "url('seda-living.jpg')",
+  "url('shangrila-dining.jpg')",
+  "url('beauty-spa.jpg')",
+  "url('bellevue-pool.jpg')"
+];
+  let index = 0;
+    const aboutText = document.getElementById("about-text");
+    const bgOverlay = document.getElementById("bg-overlay");
+    const dotsContainer = document.getElementById("dots");
+    let autoSlide;
+
+   
+    texts.forEach((_, i) => {
+      const dot = document.createElement("span");
+      dot.classList.add("dot");
+      dot.addEventListener("click", () => {
+        index = i;
+        showFeature(index);
+        resetAutoSlide();
+      });
+      dotsContainer.appendChild(dot);
+    });
+    const dots = document.querySelectorAll(".dot");
+
+    function showFeature(i) {
+      aboutText.style.opacity = 0;
+
+      setTimeout(() => {
+        aboutText.innerHTML = `
+          <h2 class="feature-title">${texts[i].title}</h2>
+          ${texts[i].content.map(p => `<p>${p}</p>`).join("")}
+        `;
+
+        bgOverlay.style.opacity = 0;
+
+        setTimeout(() => {
+          
+          bgOverlay.style.backgroundImage = backgrounds[i];
+          bgOverlay.style.opacity = 1;
+        }, 300);
+
+        aboutText.style.opacity = 1;
+        updateDots(i);
+      }, 500);
+    }
+
+    function nextFeature() {
+      index = (index + 1) % texts.length;
+      showFeature(index);
+      resetAutoSlide();
+    }
+
+    function prevFeature() {
+      index = (index - 1 + texts.length) % texts.length;
+      showFeature(index);
+      resetAutoSlide();
+    }
+
+    function updateDots(i) {
+      dots.forEach(dot => dot.classList.remove("active"));
+      dots[i].classList.add("active");
+    }
+
+    function startAutoSlide() {
+      autoSlide = setInterval(() => {
+        nextFeature();
+      }, 6000);
+    }
+
+    function resetAutoSlide() {
+      clearInterval(autoSlide);
+      startAutoSlide();
+    }
+
+    document.querySelector(".about-container").addEventListener("scroll", function () {
+      const scrollY = this.scrollTop;
+      bgOverlay.style.backgroundPosition = `center ${50 + scrollY * 0.3}%`;
+    });
+
+    bgOverlay.style.backgroundImage = backgrounds[0];
+    showFeature(0);
+    startAutoSlide();
+  </script>
+
+
+   <footer class="footer">
+  		<div class="footer-container">
+		<p>For Project Purposes only.</p>
+    		
+    			<div class="social-icons">
+      				<a href="https://www.facebook.com/share/1761VRM7V7/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      				<a href="https://www.instagram.com/_samnxcl?igsh=eHFINWQwcDNjbHpq" target="_blank"><i class="fab fa-instagram"></i></a>
+ 				<a href="https://t.me/samnxcl" target="_blank"><i class="fab fa-telegram-plane"></i></a>
+				
+      			</div>
+ 		</div>
+	</footer>
+
+</body>
+</html>
